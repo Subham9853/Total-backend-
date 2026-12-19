@@ -72,3 +72,6 @@ print(item.model_dump())
 
 print('JSON model_dump_json()')
 print(item.model_dump_json())
+
+
+#ther is something for testing
